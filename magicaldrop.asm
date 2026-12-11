@@ -26,7 +26,7 @@
 .eqv WEB_DASH 3
 .eqv WEB_GAP 2
 .eqv GOBLIN_BOMB_OFFSET 4620 # offset from goblin's top left row
-.eqv GOBLIN_BOB_RANGE 6
+.eqv GOBLIN_BOB_RANGE 5
     .data
 ##############################################################################
 # Immutable Data
@@ -54,7 +54,7 @@ goblin_offset:
 goblin_prev_offset:
     .word 260          # previous position for erasing
 goblin_bomb_colour: 
-    .word 3
+    .word 0
 goblin_dir:
     .word 1
 goblin_y:
@@ -70,7 +70,7 @@ web_cap_addr:
     .word 0
 # Timing
 cycles:
-    .word 0, 500         # sleep cycles passed since the last row advancement, 
+    .word 0, 400         # sleep cycles passed since the last row advancement, 
                          # cycles until the row shifts (target_cycles * 0.016 = seconds)
     .align 2
 time:
